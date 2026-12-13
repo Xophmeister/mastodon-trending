@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:29:09+00:00",
+  "generated_at": "2026-12-13T21:56:40+00:00",
   "servers": {
     "mastodon.social": {
       "ok": true,
@@ -7,183 +7,183 @@
       "tags": [
         {
           "rank": 1,
-          "name": "Caturday",
-          "url": "https://mastodon.social/tags/caturday",
-          "accounts_today": 500,
-          "uses_today": 585,
-          "accounts_week": 704,
-          "uses_week": 826
+          "name": "SilentSunday",
+          "url": "https://mastodon.social/tags/silentsunday",
+          "accounts_today": 708,
+          "uses_today": 800,
+          "accounts_week": 783,
+          "uses_week": 881
         },
         {
           "rank": 2,
-          "name": "ScreenshotSaturday",
-          "url": "https://mastodon.social/tags/ScreenshotSaturday",
-          "accounts_today": 80,
-          "uses_today": 88,
-          "accounts_week": 97,
-          "uses_week": 107
+          "name": "leemajors",
+          "url": "https://mastodon.social/tags/leemajors",
+          "accounts_today": 96,
+          "uses_today": 110,
+          "accounts_week": 96,
+          "uses_week": 110
         },
         {
           "rank": 3,
-          "name": "MountainTVShows",
-          "url": "https://mastodon.social/tags/mountaintvshows",
-          "accounts_today": 75,
-          "uses_today": 335,
-          "accounts_week": 75,
-          "uses_week": 335
+          "name": "lhp3",
+          "url": "https://mastodon.social/tags/lhp3",
+          "accounts_today": 53,
+          "uses_today": 54,
+          "accounts_week": 104,
+          "uses_week": 106
         },
         {
           "rank": 4,
-          "name": "wrapstodon2026",
-          "url": "https://mastodon.social/tags/wrapstodon2026",
-          "accounts_today": 314,
-          "uses_today": 325,
-          "accounts_week": 4124,
-          "uses_week": 4251
+          "name": "tatort",
+          "url": "https://mastodon.social/tags/tatort",
+          "accounts_today": 37,
+          "uses_today": 99,
+          "accounts_week": 50,
+          "uses_week": 113
         },
         {
           "rank": 5,
-          "name": "serbia",
-          "url": "https://mastodon.social/tags/serbia",
-          "accounts_today": 78,
-          "uses_today": 165,
-          "accounts_week": 108,
-          "uses_week": 204
+          "name": "SalesPersonsASongOrPoem",
+          "url": "https://mastodon.social/tags/salespersonsasongorpoem",
+          "accounts_today": 70,
+          "uses_today": 270,
+          "accounts_week": 70,
+          "uses_week": 270
         },
         {
           "rank": 6,
-          "name": "精神年齢診断",
-          "url": "https://mastodon.social/tags/%E7%B2%BE%E7%A5%9E%E5%B9%B4%E9%BD%A2%E8%A8%BA%E6%96%AD",
-          "accounts_today": 56,
-          "uses_today": 57,
-          "accounts_week": 60,
-          "uses_week": 61
-        },
-        {
-          "rank": 7,
-          "name": "sabafoto",
-          "url": "https://mastodon.social/tags/sabafoto",
-          "accounts_today": 24,
-          "uses_today": 30,
-          "accounts_week": 30,
-          "uses_week": 43
-        },
-        {
-          "rank": 8,
-          "name": "bikenite",
-          "url": "https://mastodon.social/tags/bikenite",
-          "accounts_today": 40,
-          "uses_today": 147,
-          "accounts_week": 55,
-          "uses_week": 166
-        },
-        {
-          "rank": 9,
-          "name": "Baric",
-          "url": "https://mastodon.social/tags/Baric",
-          "accounts_today": 20,
-          "uses_today": 58,
-          "accounts_week": 20,
-          "uses_week": 58
-        },
-        {
-          "rank": 10,
-          "name": "SilentSunday",
-          "url": "https://mastodon.social/tags/silentsunday",
-          "accounts_today": 21,
-          "uses_today": 22,
-          "accounts_week": 845,
-          "uses_week": 972
-        },
-        {
-          "rank": 11,
-          "name": "belgrade",
-          "url": "https://mastodon.social/tags/belgrade",
-          "accounts_today": 25,
-          "uses_today": 58,
-          "accounts_week": 26,
-          "uses_week": 59
-        },
-        {
-          "rank": 12,
-          "name": "strictly",
-          "url": "https://mastodon.social/tags/strictly",
-          "accounts_today": 20,
-          "uses_today": 179,
-          "accounts_week": 31,
-          "uses_week": 218
-        },
-        {
-          "rank": 13,
-          "name": "KPopFediChallenge2026",
-          "url": "https://mastodon.social/tags/kpopfedichallenge2026",
-          "accounts_today": 17,
-          "uses_today": 21,
-          "accounts_week": 18,
-          "uses_week": 22
-        },
-        {
-          "rank": 14,
-          "name": "dramatic",
-          "url": "https://mastodon.social/tags/dramatic",
-          "accounts_today": 15,
-          "uses_today": 18,
-          "accounts_week": 23,
-          "uses_week": 27
-        },
-        {
-          "rank": 15,
-          "name": "中の人別人に変わっただろというノートしろ",
-          "url": "https://mastodon.social/tags/%E4%B8%AD%E3%81%AE%E4%BA%BA%E5%88%A5%E4%BA%BA%E3%81%AB%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%A0%E3%82%8D%E3%81%A8%E3%81%84%E3%81%86%E3%83%8E%E3%83%BC%E3%83%88%E3%81%97%E3%82%8D",
-          "accounts_today": 28,
-          "uses_today": 29,
-          "accounts_week": 28,
-          "uses_week": 29
-        },
-        {
-          "rank": 16,
-          "name": "puigdemont",
-          "url": "https://mastodon.social/tags/puigdemont",
-          "accounts_today": 17,
-          "uses_today": 28,
-          "accounts_week": 22,
-          "uses_week": 34
-        },
-        {
-          "rank": 17,
-          "name": "WindowFriday",
-          "url": "https://mastodon.social/tags/windowfriday",
-          "accounts_today": 4,
-          "uses_today": 4,
-          "accounts_week": 106,
+          "name": "hochwasser",
+          "url": "https://mastodon.social/tags/hochwasser",
+          "accounts_today": 52,
+          "uses_today": 53,
+          "accounts_week": 113,
           "uses_week": 117
         },
         {
-          "rank": 18,
-          "name": "bartdewever",
-          "url": "https://mastodon.social/tags/bartdewever",
-          "accounts_today": 14,
+          "rank": 7,
+          "name": "rost",
+          "url": "https://mastodon.social/tags/rost",
+          "accounts_today": 34,
+          "uses_today": 45,
+          "accounts_week": 37,
+          "uses_week": 48
+        },
+        {
+          "rank": 8,
+          "name": "stillersonntag",
+          "url": "https://mastodon.social/tags/stillersonntag",
+          "accounts_today": 25,
+          "uses_today": 28,
+          "accounts_week": 26,
+          "uses_week": 29
+        },
+        {
+          "rank": 9,
+          "name": "ListeningClub",
+          "url": "https://mastodon.social/tags/listeningclub",
+          "accounts_today": 17,
+          "uses_today": 95,
+          "accounts_week": 24,
+          "uses_week": 102
+        },
+        {
+          "rank": 10,
+          "name": "SixMillionDollarMan",
+          "url": "https://mastodon.social/tags/SixMillionDollarMan",
+          "accounts_today": 16,
           "uses_today": 16,
           "accounts_week": 16,
-          "uses_week": 19
+          "uses_week": 16
+        },
+        {
+          "rank": 11,
+          "name": "fcsp",
+          "url": "https://mastodon.social/tags/fcsp",
+          "accounts_today": 37,
+          "uses_today": 87,
+          "accounts_week": 77,
+          "uses_week": 159
+        },
+        {
+          "rank": 12,
+          "name": "deencastronovo",
+          "url": "https://mastodon.social/tags/deencastronovo",
+          "accounts_today": 15,
+          "uses_today": 18,
+          "accounts_week": 20,
+          "uses_week": 26
+        },
+        {
+          "rank": 13,
+          "name": "bengals",
+          "url": "https://mastodon.social/tags/bengals",
+          "accounts_today": 15,
+          "uses_today": 34,
+          "accounts_week": 46,
+          "uses_week": 88
+        },
+        {
+          "rank": 14,
+          "name": "MyWeekCounted",
+          "url": "https://mastodon.social/tags/MyWeekCounted",
+          "accounts_today": 27,
+          "uses_today": 29,
+          "accounts_week": 46,
+          "uses_week": 49
+        },
+        {
+          "rank": 15,
+          "name": "fediworks",
+          "url": "https://mastodon.social/tags/fediworks",
+          "accounts_today": 19,
+          "uses_today": 20,
+          "accounts_week": 20,
+          "uses_week": 21
+        },
+        {
+          "rank": 16,
+          "name": "Caturday",
+          "url": "https://mastodon.social/tags/caturday",
+          "accounts_today": 96,
+          "uses_today": 124,
+          "accounts_week": 727,
+          "uses_week": 861
+        },
+        {
+          "rank": 17,
+          "name": "dailyprompt2974",
+          "url": "https://mastodon.social/tags/dailyprompt2974",
+          "accounts_today": 14,
+          "uses_today": 14,
+          "accounts_week": 16,
+          "uses_week": 16
+        },
+        {
+          "rank": 18,
+          "name": "acab",
+          "url": "https://mastodon.social/tags/acab",
+          "accounts_today": 57,
+          "uses_today": 67,
+          "accounts_week": 118,
+          "uses_week": 151
         },
         {
           "rank": 19,
-          "name": "pruef",
-          "url": "https://mastodon.social/tags/pruef",
-          "accounts_today": 76,
-          "uses_today": 110,
-          "accounts_week": 190,
-          "uses_week": 273
+          "name": "TheFallGuy",
+          "url": "https://mastodon.social/tags/TheFallGuy",
+          "accounts_today": 13,
+          "uses_today": 13,
+          "accounts_week": 14,
+          "uses_week": 14
         },
         {
           "rank": 20,
-          "name": "FensterFreitag",
-          "url": "https://mastodon.social/tags/fensterfreitag",
-          "accounts_today": 7,
-          "uses_today": 7,
-          "accounts_week": 219,
-          "uses_week": 235
+          "name": "ScreenshotSaturday",
+          "url": "https://mastodon.social/tags/ScreenshotSaturday",
+          "accounts_today": 4,
+          "uses_today": 4,
+          "accounts_week": 93,
+          "uses_week": 102
         }
       ]
     },
@@ -193,183 +193,183 @@
       "tags": [
         {
           "rank": 1,
-          "name": "caturday",
-          "url": "https://hachyderm.io/tags/caturday",
-          "accounts_today": 423,
-          "uses_today": 494,
-          "accounts_week": 624,
-          "uses_week": 724
+          "name": "silentsunday",
+          "url": "https://hachyderm.io/tags/silentsunday",
+          "accounts_today": 584,
+          "uses_today": 642,
+          "accounts_week": 655,
+          "uses_week": 716
         },
         {
           "rank": 2,
-          "name": "MountainTVShows",
-          "url": "https://hachyderm.io/tags/mountaintvshows",
-          "accounts_today": 67,
-          "uses_today": 298,
-          "accounts_week": 67,
-          "uses_week": 298
+          "name": "LeeMajors",
+          "url": "https://hachyderm.io/tags/leemajors",
+          "accounts_today": 50,
+          "uses_today": 60,
+          "accounts_week": 50,
+          "uses_week": 60
         },
         {
           "rank": 3,
-          "name": "ScreenshotSaturday",
-          "url": "https://hachyderm.io/tags/ScreenshotSaturday",
-          "accounts_today": 39,
-          "uses_today": 41,
-          "accounts_week": 51,
-          "uses_week": 54
+          "name": "SalesPersonsASongOrPoem",
+          "url": "https://hachyderm.io/tags/salespersonsasongorpoem",
+          "accounts_today": 63,
+          "uses_today": 254,
+          "accounts_week": 63,
+          "uses_week": 254
         },
         {
           "rank": 4,
-          "name": "wrapstodon2026",
-          "url": "https://hachyderm.io/tags/wrapstodon2026",
-          "accounts_today": 162,
-          "uses_today": 171,
-          "accounts_week": 2568,
-          "uses_week": 2654
-        },
-        {
-          "rank": 5,
-          "name": "Sabafoto",
-          "url": "https://hachyderm.io/tags/sabafoto",
-          "accounts_today": 24,
-          "uses_today": 30,
-          "accounts_week": 30,
-          "uses_week": 43
-        },
-        {
-          "rank": 6,
-          "name": "serbia",
-          "url": "https://hachyderm.io/tags/serbia",
-          "accounts_today": 37,
-          "uses_today": 100,
-          "accounts_week": 47,
-          "uses_week": 112
-        },
-        {
-          "rank": 7,
-          "name": "bikenite",
-          "url": "https://hachyderm.io/tags/bikenite",
-          "accounts_today": 40,
-          "uses_today": 147,
-          "accounts_week": 56,
-          "uses_week": 167
-        },
-        {
-          "rank": 8,
-          "name": "KPopFediChallenge2026",
-          "url": "https://hachyderm.io/tags/kpopfedichallenge2026",
-          "accounts_today": 17,
-          "uses_today": 21,
-          "accounts_week": 18,
-          "uses_week": 22
-        },
-        {
-          "rank": 9,
-          "name": "fensterfreitag",
-          "url": "https://hachyderm.io/tags/fensterfreitag",
-          "accounts_today": 7,
-          "uses_today": 7,
-          "accounts_week": 187,
-          "uses_week": 200
-        },
-        {
-          "rank": 10,
-          "name": "pruef",
-          "url": "https://hachyderm.io/tags/pruef",
-          "accounts_today": 62,
-          "uses_today": 93,
-          "accounts_week": 161,
-          "uses_week": 241
-        },
-        {
-          "rank": 11,
-          "name": "parkrun",
-          "url": "https://hachyderm.io/tags/parkrun",
-          "accounts_today": 17,
-          "uses_today": 23,
-          "accounts_week": 22,
-          "uses_week": 29
-        },
-        {
-          "rank": 12,
-          "name": "belgrade",
-          "url": "https://hachyderm.io/tags/belgrade",
-          "accounts_today": 19,
-          "uses_today": 49,
-          "accounts_week": 19,
-          "uses_week": 49
-        },
-        {
-          "rank": 13,
-          "name": "pruf",
-          "url": "https://hachyderm.io/tags/pruf",
-          "accounts_today": 80,
-          "uses_today": 114,
-          "accounts_week": 176,
-          "uses_week": 216
-        },
-        {
-          "rank": 14,
-          "name": "cats",
-          "url": "https://hachyderm.io/tags/cats",
-          "accounts_today": 155,
-          "uses_today": 209,
-          "accounts_week": 627,
-          "uses_week": 964
-        },
-        {
-          "rank": 15,
-          "name": "silentsunday",
-          "url": "https://hachyderm.io/tags/silentsunday",
-          "accounts_today": 15,
-          "uses_today": 16,
-          "accounts_week": 701,
-          "uses_week": 804
-        },
-        {
-          "rank": 16,
-          "name": "WindowFriday",
-          "url": "https://hachyderm.io/tags/WindowFriday",
-          "accounts_today": 4,
-          "uses_today": 4,
-          "accounts_week": 87,
-          "uses_week": 97
-        },
-        {
-          "rank": 17,
-          "name": "catsofmastodon",
-          "url": "https://hachyderm.io/tags/catsofmastodon",
-          "accounts_today": 219,
-          "uses_today": 297,
-          "accounts_week": 815,
-          "uses_week": 1204
-        },
-        {
-          "rank": 18,
-          "name": "prufdemo",
-          "url": "https://hachyderm.io/tags/prufdemo",
-          "accounts_today": 18,
-          "uses_today": 27,
+          "name": "acabday",
+          "url": "https://hachyderm.io/tags/acabday",
+          "accounts_today": 25,
+          "uses_today": 34,
           "accounts_week": 26,
           "uses_week": 35
         },
         {
-          "rank": 19,
-          "name": "AwardsSongOrPoems",
-          "url": "https://hachyderm.io/tags/awardssongorpoems",
+          "rank": 5,
+          "name": "myweekcounted",
+          "url": "https://hachyderm.io/tags/myweekcounted",
+          "accounts_today": 21,
+          "uses_today": 22,
+          "accounts_week": 32,
+          "uses_week": 34
+        },
+        {
+          "rank": 6,
+          "name": "rost",
+          "url": "https://hachyderm.io/tags/rost",
+          "accounts_today": 22,
+          "uses_today": 26,
+          "accounts_week": 24,
+          "uses_week": 28
+        },
+        {
+          "rank": 7,
+          "name": "tatort",
+          "url": "https://hachyderm.io/tags/tatort",
+          "accounts_today": 18,
+          "uses_today": 51,
+          "accounts_week": 21,
+          "uses_week": 54
+        },
+        {
+          "rank": 8,
+          "name": "listeningclub",
+          "url": "https://hachyderm.io/tags/listeningclub",
+          "accounts_today": 17,
+          "uses_today": 90,
+          "accounts_week": 24,
+          "uses_week": 97
+        },
+        {
+          "rank": 9,
+          "name": "1312Day",
+          "url": "https://hachyderm.io/tags/1312day",
+          "accounts_today": 16,
+          "uses_today": 17,
+          "accounts_week": 17,
+          "uses_week": 18
+        },
+        {
+          "rank": 10,
+          "name": "degoogle",
+          "url": "https://hachyderm.io/tags/degoogle",
+          "accounts_today": 33,
+          "uses_today": 35,
+          "accounts_week": 77,
+          "uses_week": 97
+        },
+        {
+          "rank": 11,
+          "name": "stillersonntag",
+          "url": "https://hachyderm.io/tags/stillersonntag",
+          "accounts_today": 19,
+          "uses_today": 20,
+          "accounts_week": 21,
+          "uses_week": 22
+        },
+        {
+          "rank": 12,
+          "name": "nfl",
+          "url": "https://hachyderm.io/tags/nfl",
+          "accounts_today": 68,
+          "uses_today": 318,
+          "accounts_week": 313,
+          "uses_week": 1539
+        },
+        {
+          "rank": 13,
+          "name": "acab",
+          "url": "https://hachyderm.io/tags/acab",
+          "accounts_today": 47,
+          "uses_today": 60,
+          "accounts_week": 91,
+          "uses_week": 122
+        },
+        {
+          "rank": 14,
+          "name": "lifetimeplaylist",
+          "url": "https://hachyderm.io/tags/lifetimeplaylist",
+          "accounts_today": 14,
+          "uses_today": 14,
+          "accounts_week": 20,
+          "uses_week": 20
+        },
+        {
+          "rank": 15,
+          "name": "caturday",
+          "url": "https://hachyderm.io/tags/caturday",
+          "accounts_today": 84,
+          "uses_today": 112,
+          "accounts_week": 647,
+          "uses_week": 768
+        },
+        {
+          "rank": 16,
+          "name": "fcsp",
+          "url": "https://hachyderm.io/tags/fcsp",
+          "accounts_today": 24,
+          "uses_today": 53,
+          "accounts_week": 58,
+          "uses_week": 118
+        },
+        {
+          "rank": 17,
+          "name": "MountainTVShows",
+          "url": "https://hachyderm.io/tags/mountaintvshows",
           "accounts_today": 1,
           "uses_today": 1,
-          "accounts_week": 64,
-          "uses_week": 257
+          "accounts_week": 69,
+          "uses_week": 301
+        },
+        {
+          "rank": 18,
+          "name": "Advent",
+          "url": "https://hachyderm.io/tags/Advent",
+          "accounts_today": 64,
+          "uses_today": 69,
+          "accounts_week": 188,
+          "uses_week": 206
+        },
+        {
+          "rank": 19,
+          "name": "fediworks",
+          "url": "https://hachyderm.io/tags/fediworks",
+          "accounts_today": 13,
+          "uses_today": 14,
+          "accounts_week": 13,
+          "uses_week": 14
         },
         {
           "rank": 20,
-          "name": "strictly",
-          "url": "https://hachyderm.io/tags/strictly",
-          "accounts_today": 17,
-          "uses_today": 167,
-          "accounts_week": 30,
-          "uses_week": 209
+          "name": "Police",
+          "url": "https://hachyderm.io/tags/Police",
+          "accounts_today": 9,
+          "uses_today": 11,
+          "accounts_week": 72,
+          "uses_week": 114
         }
       ]
     }

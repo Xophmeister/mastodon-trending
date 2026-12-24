@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:05:14+00:00",
+  "generated_at": "2026-12-24T23:05:17+00:00",
   "servers": {
     "mastodon.social": {
       "ok": true,
@@ -9,181 +9,181 @@
           "rank": 1,
           "name": "clinteastwood",
           "url": "https://mastodon.social/tags/clinteastwood",
-          "accounts_today": 60,
-          "uses_today": 111,
-          "accounts_week": 501,
-          "uses_week": 854
+          "accounts_today": 86,
+          "uses_today": 149,
+          "accounts_week": 527,
+          "uses_week": 892
         },
         {
           "rank": 2,
           "name": "HolidayCharactersMemoir",
           "url": "https://mastodon.social/tags/holidaycharactersmemoir",
-          "accounts_today": 67,
-          "uses_today": 237,
-          "accounts_week": 67,
-          "uses_week": 237
+          "accounts_today": 69,
+          "uses_today": 239,
+          "accounts_week": 69,
+          "uses_week": 239
         },
         {
           "rank": 3,
-          "name": "2026年もあと少しなので好きなパンを教えてください",
-          "url": "https://mastodon.social/tags/2026%E5%B9%B4%E3%82%82%E3%81%82%E3%81%A8%E5%B0%91%E3%81%97%E3%81%AA%E3%81%AE%E3%81%A7%E5%A5%BD%E3%81%8D%E3%81%AA%E3%83%91%E3%83%B3%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-          "accounts_today": 28,
-          "uses_today": 28,
-          "accounts_week": 28,
-          "uses_week": 28
+          "name": "christmaseve",
+          "url": "https://mastodon.social/tags/christmaseve",
+          "accounts_today": 243,
+          "uses_today": 304,
+          "accounts_week": 313,
+          "uses_week": 394
         },
         {
           "rank": 4,
-          "name": "アイマス年末感謝祭2026",
-          "url": "https://mastodon.social/tags/%E3%82%A2%E3%82%A4%E3%83%9E%E3%82%B9%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD2026",
-          "accounts_today": 45,
-          "uses_today": 778,
-          "accounts_week": 53,
-          "uses_week": 786
+          "name": "merrychristmas",
+          "url": "https://mastodon.social/tags/merrychristmas",
+          "accounts_today": 277,
+          "uses_today": 348,
+          "accounts_week": 462,
+          "uses_week": 582
         },
         {
           "rank": 5,
-          "name": "MeerMittwoch",
-          "url": "https://mastodon.social/tags/meermittwoch",
-          "accounts_today": 2,
-          "uses_today": 2,
-          "accounts_week": 72,
-          "uses_week": 75
+          "name": "2026年もあと少しなので好きなパンを教えてください",
+          "url": "https://mastodon.social/tags/2026%E5%B9%B4%E3%82%82%E3%81%82%E3%81%A8%E5%B0%91%E3%81%97%E3%81%AA%E3%81%AE%E3%81%A7%E5%A5%BD%E3%81%8D%E3%81%AA%E3%83%91%E3%83%B3%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+          "accounts_today": 30,
+          "uses_today": 30,
+          "accounts_week": 30,
+          "uses_week": 30
         },
         {
           "rank": 6,
-          "name": "millionradio",
-          "url": "https://mastodon.social/tags/millionradio",
-          "accounts_today": 18,
-          "uses_today": 320,
-          "accounts_week": 18,
-          "uses_week": 320
+          "name": "timeforgifts",
+          "url": "https://mastodon.social/tags/timeforgifts",
+          "accounts_today": 23,
+          "uses_today": 24,
+          "accounts_week": 23,
+          "uses_week": 24
         },
         {
           "rank": 7,
           "name": "froheweihnachten",
           "url": "https://mastodon.social/tags/froheweihnachten",
-          "accounts_today": 84,
-          "uses_today": 90,
-          "accounts_week": 115,
-          "uses_week": 122
+          "accounts_today": 118,
+          "uses_today": 131,
+          "accounts_week": 149,
+          "uses_week": 163
         },
         {
           "rank": 8,
-          "name": "実況",
-          "url": "https://mastodon.social/tags/%E5%AE%9F%E6%B3%81",
-          "accounts_today": 47,
-          "uses_today": 1206,
-          "accounts_week": 87,
-          "uses_week": 1877
+          "name": "christmas",
+          "url": "https://mastodon.social/tags/christmas",
+          "accounts_today": 1013,
+          "uses_today": 1569,
+          "accounts_week": 3289,
+          "uses_week": 5337
         },
         {
           "rank": 9,
-          "name": "christmaseve",
-          "url": "https://mastodon.social/tags/christmaseve",
-          "accounts_today": 101,
-          "uses_today": 120,
-          "accounts_week": 171,
-          "uses_week": 210
+          "name": "meta",
+          "url": "https://mastodon.social/tags/meta",
+          "accounts_today": 150,
+          "uses_today": 179,
+          "accounts_week": 434,
+          "uses_week": 502
         },
         {
           "rank": 10,
-          "name": "HolidaySweetsAMovie",
-          "url": "https://mastodon.social/tags/holidaysweetsamovie",
-          "accounts_today": 4,
-          "uses_today": 5,
-          "accounts_week": 91,
-          "uses_week": 418
+          "name": "norad",
+          "url": "https://mastodon.social/tags/norad",
+          "accounts_today": 19,
+          "uses_today": 20,
+          "accounts_week": 27,
+          "uses_week": 28
         },
         {
           "rank": 11,
-          "name": "eastwood",
-          "url": "https://mastodon.social/tags/eastwood",
-          "accounts_today": 13,
-          "uses_today": 14,
-          "accounts_week": 64,
-          "uses_week": 89
+          "name": "joyeuxnoel",
+          "url": "https://mastodon.social/tags/joyeuxnoel",
+          "accounts_today": 38,
+          "uses_today": 41,
+          "accounts_week": 51,
+          "uses_week": 54
         },
         {
           "rank": 12,
-          "name": "timeforgifts",
-          "url": "https://mastodon.social/tags/timeforgifts",
-          "accounts_today": 13,
-          "uses_today": 14,
-          "accounts_week": 13,
-          "uses_week": 14
+          "name": "ThrowbackThursday",
+          "url": "https://mastodon.social/tags/throwbackthursday",
+          "accounts_today": 38,
+          "uses_today": 48,
+          "accounts_week": 48,
+          "uses_week": 58
         },
         {
           "rank": 13,
-          "name": "ThursdayFiveList",
-          "url": "https://mastodon.social/tags/thursdayfivelist",
-          "accounts_today": 13,
-          "uses_today": 14,
-          "accounts_week": 17,
-          "uses_week": 18
+          "name": "アイマス年末感謝祭2026",
+          "url": "https://mastodon.social/tags/%E3%82%A2%E3%82%A4%E3%83%9E%E3%82%B9%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD2026",
+          "accounts_today": 46,
+          "uses_today": 779,
+          "accounts_week": 54,
+          "uses_week": 787
         },
         {
           "rank": 14,
-          "name": "gluurbril",
-          "url": "https://mastodon.social/tags/gluurbril",
-          "accounts_today": 13,
-          "uses_today": 13,
-          "accounts_week": 14,
-          "uses_week": 14
+          "name": "happyholidays",
+          "url": "https://mastodon.social/tags/happyholidays",
+          "accounts_today": 127,
+          "uses_today": 133,
+          "accounts_week": 262,
+          "uses_week": 313
         },
         {
           "rank": 15,
-          "name": "rip",
-          "url": "https://mastodon.social/tags/rip",
-          "accounts_today": 11,
-          "uses_today": 24,
-          "accounts_week": 219,
-          "uses_week": 415
+          "name": "gluurbril",
+          "url": "https://mastodon.social/tags/gluurbril",
+          "accounts_today": 19,
+          "uses_today": 20,
+          "accounts_week": 20,
+          "uses_week": 21
         },
         {
           "rank": 16,
-          "name": "せと打ってクリスマスにもらえるもの",
-          "url": "https://mastodon.social/tags/%E3%81%9B%E3%81%A8%E6%89%93%E3%81%A3%E3%81%A6%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AB%E3%82%82%E3%82%89%E3%81%88%E3%82%8B%E3%82%82%E3%81%AE",
-          "accounts_today": 5,
-          "uses_today": 5,
-          "accounts_week": 59,
-          "uses_week": 59
+          "name": "ThursdayFiveList",
+          "url": "https://mastodon.social/tags/thursdayfivelist",
+          "accounts_today": 21,
+          "uses_today": 22,
+          "accounts_week": 25,
+          "uses_week": 26
         },
         {
           "rank": 17,
-          "name": "ripclinteastwood",
-          "url": "https://mastodon.social/tags/ripclinteastwood",
-          "accounts_today": 3,
-          "uses_today": 4,
-          "accounts_week": 35,
-          "uses_week": 42
+          "name": "実況",
+          "url": "https://mastodon.social/tags/%E5%AE%9F%E6%B3%81",
+          "accounts_today": 53,
+          "uses_today": 1283,
+          "accounts_week": 93,
+          "uses_week": 1954
         },
         {
           "rank": 18,
-          "name": "hochwasser",
-          "url": "https://mastodon.social/tags/hochwasser",
-          "accounts_today": 3,
-          "uses_today": 3,
-          "accounts_week": 98,
-          "uses_week": 155
+          "name": "smartglasses",
+          "url": "https://mastodon.social/tags/smartglasses",
+          "accounts_today": 26,
+          "uses_today": 40,
+          "accounts_week": 38,
+          "uses_week": 52
         },
         {
           "rank": 19,
-          "name": "merrychristmas",
-          "url": "https://mastodon.social/tags/merrychristmas",
-          "accounts_today": 135,
-          "uses_today": 168,
-          "accounts_week": 320,
-          "uses_week": 402
+          "name": "weihnachten",
+          "url": "https://mastodon.social/tags/weihnachten",
+          "accounts_today": 429,
+          "uses_today": 586,
+          "accounts_week": 1194,
+          "uses_week": 1530
         },
         {
           "rank": 20,
-          "name": "joyeuxnoel",
-          "url": "https://mastodon.social/tags/joyeuxnoel",
-          "accounts_today": 21,
-          "uses_today": 22,
-          "accounts_week": 34,
-          "uses_week": 35
+          "name": "nochebuena",
+          "url": "https://mastodon.social/tags/nochebuena",
+          "accounts_today": 35,
+          "uses_today": 123,
+          "accounts_week": 60,
+          "uses_week": 193
         }
       ]
     },
@@ -193,24 +193,105 @@
       "tags": [
         {
           "rank": 1,
-          "name": "clinteastwood",
-          "url": "https://hachyderm.io/tags/clinteastwood",
-          "accounts_today": 27,
-          "uses_today": 42,
-          "accounts_week": 263,
-          "uses_week": 442
+          "name": "HolidayCharactersMemoir",
+          "url": "https://hachyderm.io/tags/holidaycharactersmemoir",
+          "accounts_today": 64,
+          "uses_today": 223,
+          "accounts_week": 64,
+          "uses_week": 223
         },
         {
           "rank": 2,
-          "name": "HolidayCharactersMemoir",
-          "url": "https://hachyderm.io/tags/holidaycharactersmemoir",
-          "accounts_today": 63,
-          "uses_today": 222,
-          "accounts_week": 63,
-          "uses_week": 222
+          "name": "christmaseve",
+          "url": "https://hachyderm.io/tags/christmaseve",
+          "accounts_today": 115,
+          "uses_today": 140,
+          "accounts_week": 137,
+          "uses_week": 163
         },
         {
           "rank": 3,
+          "name": "clinteastwood",
+          "url": "https://hachyderm.io/tags/clinteastwood",
+          "accounts_today": 37,
+          "uses_today": 52,
+          "accounts_week": 273,
+          "uses_week": 452
+        },
+        {
+          "rank": 4,
+          "name": "MerryChristmas",
+          "url": "https://hachyderm.io/tags/MerryChristmas",
+          "accounts_today": 122,
+          "uses_today": 179,
+          "accounts_week": 197,
+          "uses_week": 287
+        },
+        {
+          "rank": 5,
+          "name": "christmas",
+          "url": "https://hachyderm.io/tags/christmas",
+          "accounts_today": 579,
+          "uses_today": 831,
+          "accounts_week": 1803,
+          "uses_week": 2592
+        },
+        {
+          "rank": 6,
+          "name": "timeforgifts",
+          "url": "https://hachyderm.io/tags/timeforgifts",
+          "accounts_today": 22,
+          "uses_today": 23,
+          "accounts_week": 22,
+          "uses_week": 23
+        },
+        {
+          "rank": 7,
+          "name": "thursdayfivelist",
+          "url": "https://hachyderm.io/tags/thursdayfivelist",
+          "accounts_today": 21,
+          "uses_today": 22,
+          "accounts_week": 26,
+          "uses_week": 27
+        },
+        {
+          "rank": 8,
+          "name": "meta",
+          "url": "https://hachyderm.io/tags/meta",
+          "accounts_today": 101,
+          "uses_today": 117,
+          "accounts_week": 258,
+          "uses_week": 304
+        },
+        {
+          "rank": 9,
+          "name": "throwbackthursday",
+          "url": "https://hachyderm.io/tags/throwbackthursday",
+          "accounts_today": 25,
+          "uses_today": 33,
+          "accounts_week": 32,
+          "uses_week": 40
+        },
+        {
+          "rank": 10,
+          "name": "gluurbril",
+          "url": "https://hachyderm.io/tags/gluurbril",
+          "accounts_today": 15,
+          "uses_today": 16,
+          "accounts_week": 16,
+          "uses_week": 17
+        },
+        {
+          "rank": 11,
+          "name": "happyholidays",
+          "url": "https://hachyderm.io/tags/happyholidays",
+          "accounts_today": 71,
+          "uses_today": 74,
+          "accounts_week": 149,
+          "uses_week": 192
+        },
+        {
+          "rank": 12,
           "name": "HolidaySweetsAMovie",
           "url": "https://hachyderm.io/tags/holidaysweetsamovie",
           "accounts_today": 4,
@@ -219,157 +300,76 @@
           "uses_week": 393
         },
         {
-          "rank": 4,
-          "name": "meermittwoch",
-          "url": "https://hachyderm.io/tags/meermittwoch",
-          "accounts_today": 2,
-          "uses_today": 2,
-          "accounts_week": 58,
-          "uses_week": 60
-        },
-        {
-          "rank": 5,
-          "name": "timeforgifts",
-          "url": "https://hachyderm.io/tags/timeforgifts",
-          "accounts_today": 13,
-          "uses_today": 14,
-          "accounts_week": 13,
-          "uses_week": 14
-        },
-        {
-          "rank": 6,
-          "name": "thursdayfivelist",
-          "url": "https://hachyderm.io/tags/thursdayfivelist",
-          "accounts_today": 13,
-          "uses_today": 14,
-          "accounts_week": 18,
-          "uses_week": 19
-        },
-        {
-          "rank": 7,
-          "name": "gluurbril",
-          "url": "https://hachyderm.io/tags/gluurbril",
-          "accounts_today": 12,
-          "uses_today": 12,
-          "accounts_week": 13,
-          "uses_week": 13
-        },
-        {
-          "rank": 8,
-          "name": "doorsday",
-          "url": "https://hachyderm.io/tags/doorsday",
-          "accounts_today": 18,
-          "uses_today": 18,
-          "accounts_week": 27,
-          "uses_week": 28
-        },
-        {
-          "rank": 9,
-          "name": "christmaseve",
-          "url": "https://hachyderm.io/tags/christmaseve",
-          "accounts_today": 35,
-          "uses_today": 42,
-          "accounts_week": 57,
-          "uses_week": 65
-        },
-        {
-          "rank": 10,
-          "name": "rip",
-          "url": "https://hachyderm.io/tags/rip",
-          "accounts_today": 7,
-          "uses_today": 14,
-          "accounts_week": 131,
-          "uses_week": 203
-        },
-        {
-          "rank": 11,
-          "name": "eastwood",
-          "url": "https://hachyderm.io/tags/eastwood",
-          "accounts_today": 1,
-          "uses_today": 1,
-          "accounts_week": 26,
-          "uses_week": 36
-        },
-        {
-          "rank": 12,
-          "name": "MerryChristmas",
-          "url": "https://hachyderm.io/tags/MerryChristmas",
-          "accounts_today": 56,
-          "uses_today": 81,
-          "accounts_week": 131,
-          "uses_week": 189
-        },
-        {
           "rank": 13,
           "name": "froheweihnachten",
           "url": "https://hachyderm.io/tags/froheweihnachten",
-          "accounts_today": 30,
-          "uses_today": 31,
-          "accounts_week": 47,
-          "uses_week": 48
-        },
-        {
-          "rank": 14,
-          "name": "whiskerswednesday",
-          "url": "https://hachyderm.io/tags/whiskerswednesday",
-          "accounts_today": 1,
-          "uses_today": 1,
-          "accounts_week": 28,
-          "uses_week": 28
-        },
-        {
-          "rank": 15,
-          "name": "throwbackthursday",
-          "url": "https://hachyderm.io/tags/throwbackthursday",
-          "accounts_today": 11,
-          "uses_today": 13,
-          "accounts_week": 18,
-          "uses_week": 20
-        },
-        {
-          "rank": 16,
-          "name": "joyeuxnoel",
-          "url": "https://hachyderm.io/tags/joyeuxnoel",
-          "accounts_today": 7,
-          "uses_today": 7,
-          "accounts_week": 10,
-          "uses_week": 10
-        },
-        {
-          "rank": 17,
-          "name": "unitednations",
-          "url": "https://hachyderm.io/tags/unitednations",
-          "accounts_today": 7,
-          "uses_today": 8,
-          "accounts_week": 36,
-          "uses_week": 54
-        },
-        {
-          "rank": 18,
-          "name": "meta",
-          "url": "https://hachyderm.io/tags/meta",
-          "accounts_today": 52,
-          "uses_today": 61,
-          "accounts_week": 209,
-          "uses_week": 248
-        },
-        {
-          "rank": 19,
-          "name": "festivus",
-          "url": "https://hachyderm.io/tags/festivus",
-          "accounts_today": 4,
-          "uses_today": 5,
-          "accounts_week": 56,
+          "accounts_today": 45,
+          "uses_today": 46,
+          "accounts_week": 62,
           "uses_week": 63
         },
         {
+          "rank": 14,
+          "name": "heiligabend",
+          "url": "https://hachyderm.io/tags/heiligabend",
+          "accounts_today": 35,
+          "uses_today": 53,
+          "accounts_week": 54,
+          "uses_week": 76
+        },
+        {
+          "rank": 15,
+          "name": "doorsday",
+          "url": "https://hachyderm.io/tags/doorsday",
+          "accounts_today": 25,
+          "uses_today": 26,
+          "accounts_week": 34,
+          "uses_week": 36
+        },
+        {
+          "rank": 16,
+          "name": "weihnachten",
+          "url": "https://hachyderm.io/tags/weihnachten",
+          "accounts_today": 212,
+          "uses_today": 269,
+          "accounts_week": 568,
+          "uses_week": 713
+        },
+        {
+          "rank": 17,
+          "name": "joyeuxnoel",
+          "url": "https://hachyderm.io/tags/joyeuxnoel",
+          "accounts_today": 12,
+          "uses_today": 14,
+          "accounts_week": 15,
+          "uses_week": 17
+        },
+        {
+          "rank": 18,
+          "name": "thursday",
+          "url": "https://hachyderm.io/tags/thursday",
+          "accounts_today": 11,
+          "uses_today": 14,
+          "accounts_week": 12,
+          "uses_week": 15
+        },
+        {
+          "rank": 19,
+          "name": "smartglasses",
+          "url": "https://hachyderm.io/tags/smartglasses",
+          "accounts_today": 19,
+          "uses_today": 29,
+          "accounts_week": 28,
+          "uses_week": 38
+        },
+        {
           "rank": 20,
-          "name": "seawednesday",
-          "url": "https://hachyderm.io/tags/seawednesday",
-          "accounts_today": 0,
-          "uses_today": 0,
-          "accounts_week": 22,
-          "uses_week": 24
+          "name": "musiquinta",
+          "url": "https://hachyderm.io/tags/musiquinta",
+          "accounts_today": 10,
+          "uses_today": 16,
+          "accounts_week": 28,
+          "uses_week": 40
         }
       ]
     }

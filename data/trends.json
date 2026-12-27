@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:38:38+00:00",
+  "generated_at": "2026-12-27T22:28:09+00:00",
   "servers": {
     "mastodon.social": {
       "ok": true,
@@ -9,181 +9,181 @@
           "rank": 1,
           "name": "SilentSunday",
           "url": "https://mastodon.social/tags/silentsunday",
-          "accounts_today": 316,
-          "uses_today": 382,
-          "accounts_week": 400,
-          "uses_week": 485
+          "accounts_today": 662,
+          "uses_today": 779,
+          "accounts_week": 746,
+          "uses_week": 882
         },
         {
           "rank": 2,
           "name": "ProverbsOrPsalmsForWhiners",
           "url": "https://mastodon.social/tags/proverbsorpsalmsforwhiners",
           "accounts_today": 60,
-          "uses_today": 250,
+          "uses_today": 252,
           "accounts_week": 60,
-          "uses_week": 250
+          "uses_week": 252
         },
         {
           "rank": 3,
-          "name": "入管法改悪反対アクション",
-          "url": "https://mastodon.social/tags/%E5%85%A5%E7%AE%A1%E6%B3%95%E6%94%B9%E6%82%AA%E5%8F%8D%E5%AF%BE%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
-          "accounts_today": 40,
-          "uses_today": 54,
-          "accounts_week": 46,
-          "uses_week": 67
+          "name": "stillersonntag",
+          "url": "https://mastodon.social/tags/stillersonntag",
+          "accounts_today": 27,
+          "uses_today": 28,
+          "accounts_week": 28,
+          "uses_week": 29
         },
         {
           "rank": 4,
-          "name": "Caturday",
-          "url": "https://mastodon.social/tags/caturday",
-          "accounts_today": 65,
-          "uses_today": 68,
-          "accounts_week": 642,
-          "uses_week": 736
+          "name": "dartswm",
+          "url": "https://mastodon.social/tags/dartswm",
+          "accounts_today": 24,
+          "uses_today": 53,
+          "accounts_week": 59,
+          "uses_week": 159
         },
         {
           "rank": 5,
-          "name": "HolidayRegretsASong",
-          "url": "https://mastodon.social/tags/holidayregretsasong",
-          "accounts_today": 1,
-          "uses_today": 1,
-          "accounts_week": 64,
-          "uses_week": 166
+          "name": "darts",
+          "url": "https://mastodon.social/tags/darts",
+          "accounts_today": 29,
+          "uses_today": 67,
+          "accounts_week": 93,
+          "uses_week": 210
         },
         {
           "rank": 6,
-          "name": "stillersonntag",
-          "url": "https://mastodon.social/tags/stillersonntag",
-          "accounts_today": 17,
+          "name": "vodafone",
+          "url": "https://mastodon.social/tags/vodafone",
+          "accounts_today": 18,
           "uses_today": 18,
-          "accounts_week": 18,
-          "uses_week": 19
+          "accounts_week": 32,
+          "uses_week": 33
         },
         {
           "rank": 7,
+          "name": "MyWeekCounted",
+          "url": "https://mastodon.social/tags/MyWeekCounted",
+          "accounts_today": 32,
+          "uses_today": 34,
+          "accounts_week": 50,
+          "uses_week": 53
+        },
+        {
+          "rank": 8,
+          "name": "patriots",
+          "url": "https://mastodon.social/tags/patriots",
+          "accounts_today": 16,
+          "uses_today": 24,
+          "accounts_week": 56,
+          "uses_week": 85
+        },
+        {
+          "rank": 9,
+          "name": "入管法改悪反対アクション",
+          "url": "https://mastodon.social/tags/%E5%85%A5%E7%AE%A1%E6%B3%95%E6%94%B9%E6%82%AA%E5%8F%8D%E5%AF%BE%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+          "accounts_today": 45,
+          "uses_today": 65,
+          "accounts_week": 51,
+          "uses_week": 78
+        },
+        {
+          "rank": 10,
+          "name": "carriefisher",
+          "url": "https://mastodon.social/tags/carriefisher",
+          "accounts_today": 16,
+          "uses_today": 16,
+          "accounts_week": 17,
+          "uses_week": 17
+        },
+        {
+          "rank": 11,
+          "name": "FotoVorschlag",
+          "url": "https://mastodon.social/tags/FotoVorschlag",
+          "accounts_today": 247,
+          "uses_today": 296,
+          "accounts_week": 1177,
+          "uses_week": 1382
+        },
+        {
+          "rank": 12,
+          "name": "crystalpalace",
+          "url": "https://mastodon.social/tags/crystalpalace",
+          "accounts_today": 14,
+          "uses_today": 21,
+          "accounts_week": 24,
+          "uses_week": 31
+        },
+        {
+          "rank": 13,
+          "name": "cameroon",
+          "url": "https://mastodon.social/tags/cameroon",
+          "accounts_today": 13,
+          "uses_today": 20,
+          "accounts_week": 19,
+          "uses_week": 26
+        },
+        {
+          "rank": 14,
           "name": "日本社会はあらゆるルーツの人とともに",
           "url": "https://mastodon.social/tags/%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E3%81%AF%E3%81%82%E3%82%89%E3%82%86%E3%82%8B%E3%83%AB%E3%83%BC%E3%83%84%E3%81%AE%E4%BA%BA%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB",
-          "accounts_today": 18,
-          "uses_today": 19,
+          "accounts_today": 20,
+          "uses_today": 21,
+          "accounts_week": 20,
+          "uses_week": 21
+        },
+        {
+          "rank": 15,
+          "name": "chelsea",
+          "url": "https://mastodon.social/tags/chelsea",
+          "accounts_today": 17,
+          "uses_today": 45,
+          "accounts_week": 64,
+          "uses_week": 128
+        },
+        {
+          "rank": 16,
+          "name": "tiakola",
+          "url": "https://mastodon.social/tags/tiakola",
+          "accounts_today": 11,
+          "uses_today": 15,
+          "accounts_week": 11,
+          "uses_week": 15
+        },
+        {
+          "rank": 17,
+          "name": "congresseverywhere",
+          "url": "https://mastodon.social/tags/congresseverywhere",
+          "accounts_today": 11,
+          "uses_today": 12,
           "accounts_week": 18,
           "uses_week": 19
         },
         {
-          "rank": 8,
-          "name": "年末なので今年描いた絵を出して今年最後に繋がりたい",
-          "url": "https://mastodon.social/tags/%E5%B9%B4%E6%9C%AB%E3%81%AA%E3%81%AE%E3%81%A7%E4%BB%8A%E5%B9%B4%E6%8F%8F%E3%81%84%E3%81%9F%E7%B5%B5%E3%82%92%E5%87%BA%E3%81%97%E3%81%A6%E4%BB%8A%E5%B9%B4%E6%9C%80%E5%BE%8C%E3%81%AB%E7%B9%8B%E3%81%8C%E3%82%8A%E3%81%9F%E3%81%84",
-          "accounts_today": 17,
-          "uses_today": 18,
-          "accounts_week": 62,
-          "uses_week": 68
-        },
-        {
-          "rank": 9,
-          "name": "好きなミスドのドーナツ書いてね",
-          "url": "https://mastodon.social/tags/%E5%A5%BD%E3%81%8D%E3%81%AA%E3%83%9F%E3%82%B9%E3%83%89%E3%81%AE%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%AD",
-          "accounts_today": 14,
-          "uses_today": 14,
-          "accounts_week": 14,
-          "uses_week": 14
-        },
-        {
-          "rank": 10,
-          "name": "入管法改悪反対",
-          "url": "https://mastodon.social/tags/%E5%85%A5%E7%AE%A1%E6%B3%95%E6%94%B9%E6%82%AA%E5%8F%8D%E5%AF%BE",
-          "accounts_today": 12,
-          "uses_today": 13,
-          "accounts_week": 12,
-          "uses_week": 13
-        },
-        {
-          "rank": 11,
-          "name": "stopゼロプラン",
-          "url": "https://mastodon.social/tags/stop%E3%82%BC%E3%83%AD%E3%83%97%E3%83%A9%E3%83%B3",
-          "accounts_today": 12,
-          "uses_today": 12,
-          "accounts_week": 12,
-          "uses_week": 12
-        },
-        {
-          "rank": 12,
-          "name": "FotoVorschlag",
-          "url": "https://mastodon.social/tags/FotoVorschlag",
-          "accounts_today": 199,
-          "uses_today": 240,
-          "accounts_week": 1129,
-          "uses_week": 1326
-        },
-        {
-          "rank": 13,
-          "name": "boxingday",
-          "url": "https://mastodon.social/tags/boxingday",
-          "accounts_today": 15,
-          "uses_today": 15,
-          "accounts_week": 190,
-          "uses_week": 242
-        },
-        {
-          "rank": 14,
-          "name": "ScreenshotSaturday",
-          "url": "https://mastodon.social/tags/ScreenshotSaturday",
-          "accounts_today": 8,
-          "uses_today": 10,
-          "accounts_week": 77,
-          "uses_week": 102
-        },
-        {
-          "rank": 15,
-          "name": "排除ではなく共生を",
-          "url": "https://mastodon.social/tags/%E6%8E%92%E9%99%A4%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E5%85%B1%E7%94%9F%E3%82%92",
-          "accounts_today": 11,
-          "uses_today": 13,
-          "accounts_week": 11,
-          "uses_week": 13
-        },
-        {
-          "rank": 16,
-          "name": "40c3",
-          "url": "https://mastodon.social/tags/40c3",
-          "accounts_today": 703,
-          "uses_today": 1090,
-          "accounts_week": 2608,
-          "uses_week": 3825
-        },
-        {
-          "rank": 17,
-          "name": "hezbollah",
-          "url": "https://mastodon.social/tags/hezbollah",
-          "accounts_today": 28,
-          "uses_today": 58,
-          "accounts_week": 98,
-          "uses_week": 178
-        },
-        {
           "rank": 18,
-          "name": "restaurants",
-          "url": "https://mastodon.social/tags/restaurants",
-          "accounts_today": 9,
-          "uses_today": 9,
-          "accounts_week": 26,
-          "uses_week": 26
+          "name": "ListeningClub",
+          "url": "https://mastodon.social/tags/listeningclub",
+          "accounts_today": 24,
+          "uses_today": 323,
+          "accounts_week": 32,
+          "uses_week": 341
         },
         {
           "rank": 19,
-          "name": "有馬記念",
-          "url": "https://mastodon.social/tags/%E6%9C%89%E9%A6%AC%E8%A8%98%E5%BF%B5",
-          "accounts_today": 17,
-          "uses_today": 40,
-          "accounts_week": 26,
-          "uses_week": 52
+          "name": "asahilinux",
+          "url": "https://mastodon.social/tags/asahilinux",
+          "accounts_today": 11,
+          "uses_today": 11,
+          "accounts_week": 21,
+          "uses_week": 21
         },
         {
           "rank": 20,
-          "name": "Ecuador",
-          "url": "https://mastodon.social/tags/ecuador",
-          "accounts_today": 8,
-          "uses_today": 8,
-          "accounts_week": 64,
-          "uses_week": 74
+          "name": "weeknotes",
+          "url": "https://mastodon.social/tags/weeknotes",
+          "accounts_today": 10,
+          "uses_today": 11,
+          "accounts_week": 22,
+          "uses_week": 24
         }
       ]
     },
@@ -195,31 +195,103 @@
           "rank": 1,
           "name": "silentsunday",
           "url": "https://hachyderm.io/tags/silentsunday",
-          "accounts_today": 263,
-          "uses_today": 293,
-          "accounts_week": 335,
-          "uses_week": 381
+          "accounts_today": 554,
+          "uses_today": 623,
+          "accounts_week": 626,
+          "uses_week": 711
         },
         {
           "rank": 2,
           "name": "ProverbsOrPsalmsForWhiners",
           "url": "https://hachyderm.io/tags/proverbsorpsalmsforwhiners",
           "accounts_today": 56,
-          "uses_today": 211,
+          "uses_today": 213,
           "accounts_week": 56,
-          "uses_week": 211
+          "uses_week": 213
         },
         {
           "rank": 3,
-          "name": "入管法改悪反対アクション",
-          "url": "https://hachyderm.io/tags/%E5%85%A5%E7%AE%A1%E6%B3%95%E6%94%B9%E6%82%AA%E5%8F%8D%E5%AF%BE%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
-          "accounts_today": 22,
-          "uses_today": 27,
-          "accounts_week": 26,
-          "uses_week": 38
+          "name": "myweekcounted",
+          "url": "https://hachyderm.io/tags/myweekcounted",
+          "accounts_today": 23,
+          "uses_today": 24,
+          "accounts_week": 32,
+          "uses_week": 34
         },
         {
           "rank": 4,
+          "name": "入管法改悪反対アクション",
+          "url": "https://hachyderm.io/tags/%E5%85%A5%E7%AE%A1%E6%B3%95%E6%94%B9%E6%82%AA%E5%8F%8D%E5%AF%BE%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+          "accounts_today": 28,
+          "uses_today": 35,
+          "accounts_week": 32,
+          "uses_week": 46
+        },
+        {
+          "rank": 5,
+          "name": "dartswm",
+          "url": "https://hachyderm.io/tags/dartswm",
+          "accounts_today": 15,
+          "uses_today": 26,
+          "accounts_week": 35,
+          "uses_week": 70
+        },
+        {
+          "rank": 6,
+          "name": "stillersonntag",
+          "url": "https://hachyderm.io/tags/stillersonntag",
+          "accounts_today": 16,
+          "uses_today": 17,
+          "accounts_week": 17,
+          "uses_week": 18
+        },
+        {
+          "rank": 7,
+          "name": "darts",
+          "url": "https://hachyderm.io/tags/darts",
+          "accounts_today": 18,
+          "uses_today": 39,
+          "accounts_week": 53,
+          "uses_week": 110
+        },
+        {
+          "rank": 8,
+          "name": "jets",
+          "url": "https://hachyderm.io/tags/jets",
+          "accounts_today": 13,
+          "uses_today": 43,
+          "accounts_week": 27,
+          "uses_week": 59
+        },
+        {
+          "rank": 9,
+          "name": "listeningclub",
+          "url": "https://hachyderm.io/tags/listeningclub",
+          "accounts_today": 23,
+          "uses_today": 323,
+          "accounts_week": 30,
+          "uses_week": 340
+        },
+        {
+          "rank": 10,
+          "name": "vodafone",
+          "url": "https://hachyderm.io/tags/vodafone",
+          "accounts_today": 10,
+          "uses_today": 10,
+          "accounts_week": 15,
+          "uses_week": 15
+        },
+        {
+          "rank": 11,
+          "name": "commanders",
+          "url": "https://hachyderm.io/tags/commanders",
+          "accounts_today": 14,
+          "uses_today": 25,
+          "accounts_week": 21,
+          "uses_week": 34
+        },
+        {
+          "rank": 12,
           "name": "HolidayRegretsASong",
           "url": "https://hachyderm.io/tags/holidayregretsasong",
           "accounts_today": 0,
@@ -228,148 +300,76 @@
           "uses_week": 161
         },
         {
-          "rank": 5,
-          "name": "caturday",
-          "url": "https://hachyderm.io/tags/caturday",
-          "accounts_today": 53,
-          "uses_today": 55,
-          "accounts_week": 588,
-          "uses_week": 667
-        },
-        {
-          "rank": 6,
-          "name": "日本社会はあらゆるルーツの人とともに",
-          "url": "https://hachyderm.io/tags/%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E3%81%AF%E3%81%82%E3%82%89%E3%82%86%E3%82%8B%E3%83%AB%E3%83%BC%E3%83%84%E3%81%AE%E4%BA%BA%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB",
-          "accounts_today": 11,
-          "uses_today": 11,
-          "accounts_week": 11,
-          "uses_week": 11
-        },
-        {
-          "rank": 7,
-          "name": "永住許可の取消しに反対します",
-          "url": "https://hachyderm.io/tags/%E6%B0%B8%E4%BD%8F%E8%A8%B1%E5%8F%AF%E3%81%AE%E5%8F%96%E6%B6%88%E3%81%97%E3%81%AB%E5%8F%8D%E5%AF%BE%E3%81%97%E3%81%BE%E3%81%99",
-          "accounts_today": 9,
-          "uses_today": 9,
-          "accounts_week": 9,
-          "uses_week": 9
-        },
-        {
-          "rank": 8,
-          "name": "BoxingDay",
-          "url": "https://hachyderm.io/tags/boxingday",
-          "accounts_today": 9,
-          "uses_today": 9,
-          "accounts_week": 95,
-          "uses_week": 108
-        },
-        {
-          "rank": 9,
-          "name": "40c3",
-          "url": "https://hachyderm.io/tags/40c3",
-          "accounts_today": 566,
-          "uses_today": 843,
-          "accounts_week": 2178,
-          "uses_week": 3130
-        },
-        {
-          "rank": 10,
-          "name": "入管法改悪反対",
-          "url": "https://hachyderm.io/tags/%E5%85%A5%E7%AE%A1%E6%B3%95%E6%94%B9%E6%82%AA%E5%8F%8D%E5%AF%BE",
-          "accounts_today": 8,
-          "uses_today": 9,
-          "accounts_week": 8,
-          "uses_week": 9
-        },
-        {
-          "rank": 11,
-          "name": "ethics",
-          "url": "https://hachyderm.io/tags/ethics",
-          "accounts_today": 7,
-          "uses_today": 10,
-          "accounts_week": 37,
-          "uses_week": 48
-        },
-        {
-          "rank": 12,
-          "name": "zahnderzeit",
-          "url": "https://hachyderm.io/tags/zahnderzeit",
-          "accounts_today": 8,
-          "uses_today": 9,
-          "accounts_week": 8,
-          "uses_week": 9
-        },
-        {
           "rank": 13,
-          "name": "Neujahr",
-          "url": "https://hachyderm.io/tags/Neujahr",
-          "accounts_today": 7,
-          "uses_today": 7,
-          "accounts_week": 21,
-          "uses_week": 21
+          "name": "lifetimeplaylist",
+          "url": "https://hachyderm.io/tags/lifetimeplaylist",
+          "accounts_today": 11,
+          "uses_today": 13,
+          "accounts_week": 13,
+          "uses_week": 15
         },
         {
           "rank": 14,
-          "name": "lifetimeplaylist",
-          "url": "https://hachyderm.io/tags/lifetimeplaylist",
-          "accounts_today": 7,
-          "uses_today": 7,
-          "accounts_week": 9,
-          "uses_week": 9
+          "name": "sunday",
+          "url": "https://hachyderm.io/tags/sunday",
+          "accounts_today": 22,
+          "uses_today": 23,
+          "accounts_week": 27,
+          "uses_week": 28
         },
         {
           "rank": 15,
           "name": "FotoVorschlag",
           "url": "https://hachyderm.io/tags/FotoVorschlag",
-          "accounts_today": 127,
-          "uses_today": 145,
-          "accounts_week": 746,
-          "uses_week": 847
+          "accounts_today": 159,
+          "uses_today": 183,
+          "accounts_week": 778,
+          "uses_week": 885
         },
         {
           "rank": 16,
-          "name": "vikings",
-          "url": "https://hachyderm.io/tags/vikings",
-          "accounts_today": 12,
-          "uses_today": 23,
-          "accounts_week": 33,
-          "uses_week": 51
+          "name": "bollerverbot",
+          "url": "https://hachyderm.io/tags/bollerverbot",
+          "accounts_today": 10,
+          "uses_today": 10,
+          "accounts_week": 34,
+          "uses_week": 34
         },
         {
           "rank": 17,
-          "name": "commanders",
-          "url": "https://hachyderm.io/tags/commanders",
-          "accounts_today": 12,
-          "uses_today": 23,
-          "accounts_week": 19,
-          "uses_week": 32
+          "name": "vikings",
+          "url": "https://hachyderm.io/tags/vikings",
+          "accounts_today": 13,
+          "uses_today": 24,
+          "accounts_week": 34,
+          "uses_week": 52
         },
         {
           "rank": 18,
-          "name": "Bunnings",
-          "url": "https://hachyderm.io/tags/Bunnings",
-          "accounts_today": 8,
-          "uses_today": 11,
-          "accounts_week": 9,
-          "uses_week": 12
+          "name": "caturday",
+          "url": "https://hachyderm.io/tags/caturday",
+          "accounts_today": 75,
+          "uses_today": 87,
+          "accounts_week": 610,
+          "uses_week": 699
         },
         {
           "rank": 19,
-          "name": "stillersonntag",
-          "url": "https://hachyderm.io/tags/stillersonntag",
-          "accounts_today": 8,
-          "uses_today": 9,
-          "accounts_week": 9,
-          "uses_week": 10
+          "name": "congresseverywhere",
+          "url": "https://hachyderm.io/tags/congresseverywhere",
+          "accounts_today": 9,
+          "uses_today": 10,
+          "accounts_week": 14,
+          "uses_week": 15
         },
         {
           "rank": 20,
-          "name": "cuba",
-          "url": "https://hachyderm.io/tags/cuba",
-          "accounts_today": 67,
-          "uses_today": 88,
-          "accounts_week": 328,
-          "uses_week": 482
+          "name": "weeknotes",
+          "url": "https://hachyderm.io/tags/weeknotes",
+          "accounts_today": 9,
+          "uses_today": 9,
+          "accounts_week": 21,
+          "uses_week": 22
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:43:49+00:00",
+  "generated_at": "2027-01-01T15:09:42+00:00",
   "servers": {
     "mastodon.social": {
       "ok": true,
@@ -7,183 +7,183 @@
       "tags": [
         {
           "rank": 1,
-          "name": "happynewyear",
-          "url": "https://mastodon.social/tags/happynewyear",
-          "accounts_today": 584,
-          "uses_today": 717,
-          "accounts_week": 667,
-          "uses_week": 812
+          "name": "FailedResolutionsASong",
+          "url": "https://mastodon.social/tags/failedresolutionsasong",
+          "accounts_today": 66,
+          "uses_today": 189,
+          "accounts_week": 66,
+          "uses_week": 189
         },
         {
           "rank": 2,
-          "name": "MashupSpecies",
-          "url": "https://mastodon.social/tags/mashupspecies",
-          "accounts_today": 75,
-          "uses_today": 295,
-          "accounts_week": 75,
-          "uses_week": 295
+          "name": "Monóculos2027",
+          "url": "https://mastodon.social/tags/monoculos2027",
+          "accounts_today": 66,
+          "uses_today": 455,
+          "accounts_week": 67,
+          "uses_week": 456
         },
         {
           "rank": 3,
-          "name": "Happynewyear2027",
-          "url": "https://mastodon.social/tags/happynewyear2027",
-          "accounts_today": 180,
-          "uses_today": 219,
-          "accounts_week": 206,
-          "uses_week": 245
+          "name": "FensterFreitag",
+          "url": "https://mastodon.social/tags/fensterfreitag",
+          "accounts_today": 83,
+          "uses_today": 92,
+          "accounts_week": 99,
+          "uses_week": 108
         },
         {
           "rank": 4,
-          "name": "newyear",
-          "url": "https://mastodon.social/tags/newyear",
-          "accounts_today": 491,
-          "uses_today": 650,
-          "accounts_week": 787,
-          "uses_week": 1097
-        },
-        {
-          "rank": 5,
-          "name": "DoorsDay",
-          "url": "https://mastodon.social/tags/doorsday",
-          "accounts_today": 40,
+          "name": "WindowFriday",
+          "url": "https://mastodon.social/tags/windowfriday",
+          "accounts_today": 37,
           "uses_today": 40,
-          "accounts_week": 44,
-          "uses_week": 44
-        },
-        {
-          "rank": 6,
-          "name": "newyearseve",
-          "url": "https://mastodon.social/tags/newyearseve",
-          "accounts_today": 312,
-          "uses_today": 479,
-          "accounts_week": 477,
-          "uses_week": 737
-        },
-        {
-          "rank": 7,
-          "name": "shindanmaker",
-          "url": "https://mastodon.social/tags/shindanmaker",
-          "accounts_today": 124,
-          "uses_today": 153,
-          "accounts_week": 246,
-          "uses_week": 290
-        },
-        {
-          "rank": 8,
-          "name": "ThursdayFiveList",
-          "url": "https://mastodon.social/tags/thursdayfivelist",
-          "accounts_today": 28,
-          "uses_today": 33,
-          "accounts_week": 29,
-          "uses_week": 34
-        },
-        {
-          "rank": 9,
-          "name": "ejug",
-          "url": "https://mastodon.social/tags/ejug",
-          "accounts_today": 36,
-          "uses_today": 44,
-          "accounts_week": 36,
-          "uses_week": 44
-        },
-        {
-          "rank": 10,
-          "name": "nye",
-          "url": "https://mastodon.social/tags/nye",
-          "accounts_today": 117,
-          "uses_today": 141,
-          "accounts_week": 152,
-          "uses_week": 176
-        },
-        {
-          "rank": 11,
-          "name": "musiquinta",
-          "url": "https://mastodon.social/tags/musiquinta",
-          "accounts_today": 26,
-          "uses_today": 38,
-          "accounts_week": 31,
+          "accounts_week": 40,
           "uses_week": 43
         },
         {
+          "rank": 5,
+          "name": "JukeboxFridayNight",
+          "url": "https://mastodon.social/tags/jukeboxfridaynight",
+          "accounts_today": 34,
+          "uses_today": 153,
+          "accounts_week": 35,
+          "uses_week": 154
+        },
+        {
+          "rank": 6,
+          "name": "pastpresentfuture",
+          "url": "https://mastodon.social/tags/pastpresentfuture",
+          "accounts_today": 33,
+          "uses_today": 151,
+          "accounts_week": 33,
+          "uses_week": 151
+        },
+        {
+          "rank": 7,
+          "name": "happynewyear",
+          "url": "https://mastodon.social/tags/happynewyear",
+          "accounts_today": 620,
+          "uses_today": 715,
+          "accounts_week": 1285,
+          "uses_week": 1532
+        },
+        {
+          "rank": 8,
+          "name": "MashupSpecies",
+          "url": "https://mastodon.social/tags/mashupspecies",
+          "accounts_today": 4,
+          "uses_today": 11,
+          "accounts_week": 80,
+          "uses_week": 307
+        },
+        {
+          "rank": 9,
+          "name": "クソデカおみくじ",
+          "url": "https://mastodon.social/tags/%E3%82%AF%E3%82%BD%E3%83%87%E3%82%AB%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98",
+          "accounts_today": 34,
+          "uses_today": 35,
+          "accounts_week": 37,
+          "uses_week": 38
+        },
+        {
+          "rank": 10,
+          "name": "kiefersutherland",
+          "url": "https://mastodon.social/tags/kiefersutherland",
+          "accounts_today": 17,
+          "uses_today": 17,
+          "accounts_week": 18,
+          "uses_week": 18
+        },
+        {
+          "rank": 11,
+          "name": "neujahrskonzert",
+          "url": "https://mastodon.social/tags/neujahrskonzert",
+          "accounts_today": 28,
+          "uses_today": 124,
+          "accounts_week": 34,
+          "uses_week": 130
+        },
+        {
           "rank": 12,
-          "name": "feliz2027",
-          "url": "https://mastodon.social/tags/feliz2027",
-          "accounts_today": 44,
-          "uses_today": 75,
-          "accounts_week": 52,
-          "uses_week": 100
+          "name": "monoculos",
+          "url": "https://mastodon.social/tags/monoculos",
+          "accounts_today": 16,
+          "uses_today": 82,
+          "accounts_week": 17,
+          "uses_week": 83
         },
         {
           "rank": 13,
-          "name": "BonneAnnee2027",
-          "url": "https://mastodon.social/tags/bonneannee2027",
-          "accounts_today": 24,
-          "uses_today": 24,
-          "accounts_week": 27,
-          "uses_week": 27
+          "name": "FootpathFriday",
+          "url": "https://mastodon.social/tags/FootpathFriday",
+          "accounts_today": 13,
+          "uses_today": 13,
+          "accounts_week": 18,
+          "uses_week": 18
         },
         {
           "rank": 14,
-          "name": "frohesneuesjahr",
-          "url": "https://mastodon.social/tags/frohesneuesjahr",
-          "accounts_today": 23,
-          "uses_today": 27,
-          "accounts_week": 25,
-          "uses_week": 29
+          "name": "Happynewyear2027",
+          "url": "https://mastodon.social/tags/happynewyear2027",
+          "accounts_today": 177,
+          "uses_today": 249,
+          "accounts_week": 388,
+          "uses_week": 502
         },
         {
           "rank": 15,
-          "name": "neujahr2027",
-          "url": "https://mastodon.social/tags/neujahr2027",
-          "accounts_today": 24,
-          "uses_today": 26,
-          "accounts_week": 29,
-          "uses_week": 31
+          "name": "lhp3",
+          "url": "https://mastodon.social/tags/lhp3",
+          "accounts_today": 100,
+          "uses_today": 113,
+          "accounts_week": 311,
+          "uses_week": 327
         },
         {
           "rank": 16,
-          "name": "silvester",
-          "url": "https://mastodon.social/tags/silvester",
-          "accounts_today": 363,
-          "uses_today": 570,
-          "accounts_week": 699,
-          "uses_week": 1031
+          "name": "VendrediLecture",
+          "url": "https://mastodon.social/tags/vendredilecture",
+          "accounts_today": 33,
+          "uses_today": 40,
+          "accounts_week": 53,
+          "uses_week": 73
         },
         {
           "rank": 17,
-          "name": "thelast",
-          "url": "https://mastodon.social/tags/thelast",
-          "accounts_today": 22,
-          "uses_today": 24,
-          "accounts_week": 23,
-          "uses_week": 25
+          "name": "hochwasser",
+          "url": "https://mastodon.social/tags/hochwasser",
+          "accounts_today": 102,
+          "uses_today": 116,
+          "accounts_week": 327,
+          "uses_week": 350
         },
         {
           "rank": 18,
-          "name": "gutenrutsch",
-          "url": "https://mastodon.social/tags/gutenrutsch",
-          "accounts_today": 58,
-          "uses_today": 60,
-          "accounts_week": 68,
-          "uses_week": 70
+          "name": "newyear",
+          "url": "https://mastodon.social/tags/newyear",
+          "accounts_today": 397,
+          "uses_today": 542,
+          "accounts_week": 1181,
+          "uses_week": 1634
         },
         {
           "rank": 19,
-          "name": "NewYear2027",
-          "url": "https://mastodon.social/tags/newyear2027",
-          "accounts_today": 132,
-          "uses_today": 153,
-          "accounts_week": 215,
-          "uses_week": 244
+          "name": "FursuitFriday",
+          "url": "https://mastodon.social/tags/fursuitfriday",
+          "accounts_today": 19,
+          "uses_today": 19,
+          "accounts_week": 28,
+          "uses_week": 28
         },
         {
           "rank": 20,
-          "name": "ThrowbackThursday",
-          "url": "https://mastodon.social/tags/throwbackthursday",
-          "accounts_today": 41,
-          "uses_today": 45,
-          "accounts_week": 46,
-          "uses_week": 50
+          "name": "dailyprompt2609",
+          "url": "https://mastodon.social/tags/dailyprompt2609",
+          "accounts_today": 17,
+          "uses_today": 17,
+          "accounts_week": 20,
+          "uses_week": 20
         }
       ]
     },
@@ -193,183 +193,183 @@
       "tags": [
         {
           "rank": 1,
-          "name": "happynewyear",
-          "url": "https://hachyderm.io/tags/happynewyear",
-          "accounts_today": 288,
-          "uses_today": 360,
-          "accounts_week": 323,
-          "uses_week": 402
+          "name": "FailedResolutionsASong",
+          "url": "https://hachyderm.io/tags/failedresolutionsasong",
+          "accounts_today": 65,
+          "uses_today": 191,
+          "accounts_week": 65,
+          "uses_week": 191
         },
         {
           "rank": 2,
-          "name": "MashupSpecies",
-          "url": "https://hachyderm.io/tags/mashupspecies",
-          "accounts_today": 73,
-          "uses_today": 279,
-          "accounts_week": 73,
-          "uses_week": 279
+          "name": "fensterfreitag",
+          "url": "https://hachyderm.io/tags/fensterfreitag",
+          "accounts_today": 62,
+          "uses_today": 71,
+          "accounts_week": 87,
+          "uses_week": 96
         },
         {
           "rank": 3,
-          "name": "newyear",
-          "url": "https://hachyderm.io/tags/newyear",
-          "accounts_today": 276,
-          "uses_today": 367,
-          "accounts_week": 392,
-          "uses_week": 534
+          "name": "Monóculos2027",
+          "url": "https://hachyderm.io/tags/monoculos2027",
+          "accounts_today": 38,
+          "uses_today": 132,
+          "accounts_week": 38,
+          "uses_week": 132
         },
         {
           "rank": 4,
-          "name": "NewYearsEve",
-          "url": "https://hachyderm.io/tags/NewYearsEve",
-          "accounts_today": 172,
-          "uses_today": 276,
-          "accounts_week": 229,
-          "uses_week": 367
+          "name": "JukeboxFridayNight",
+          "url": "https://hachyderm.io/tags/JukeboxFridayNight",
+          "accounts_today": 31,
+          "uses_today": 149,
+          "accounts_week": 32,
+          "uses_week": 150
         },
         {
           "rank": 5,
-          "name": "thursdayfivelist",
-          "url": "https://hachyderm.io/tags/thursdayfivelist",
-          "accounts_today": 28,
-          "uses_today": 34,
-          "accounts_week": 29,
-          "uses_week": 35
+          "name": "pastpresentfuture",
+          "url": "https://hachyderm.io/tags/pastpresentfuture",
+          "accounts_today": 31,
+          "uses_today": 148,
+          "accounts_week": 31,
+          "uses_week": 148
         },
         {
           "rank": 6,
-          "name": "GutenRutsch",
-          "url": "https://hachyderm.io/tags/gutenrutsch",
+          "name": "WindowFriday",
+          "url": "https://hachyderm.io/tags/WindowFriday",
           "accounts_today": 28,
-          "uses_today": 29,
-          "accounts_week": 29,
-          "uses_week": 30
+          "uses_today": 31,
+          "accounts_week": 35,
+          "uses_week": 38
         },
         {
           "rank": 7,
-          "name": "happynewyear2027",
-          "url": "https://hachyderm.io/tags/happynewyear2027",
-          "accounts_today": 53,
-          "uses_today": 78,
-          "accounts_week": 59,
-          "uses_week": 84
+          "name": "happynewyear",
+          "url": "https://hachyderm.io/tags/happynewyear",
+          "accounts_today": 335,
+          "uses_today": 389,
+          "accounts_week": 661,
+          "uses_week": 802
         },
         {
           "rank": 8,
-          "name": "throwbackthursday",
-          "url": "https://hachyderm.io/tags/throwbackthursday",
-          "accounts_today": 26,
-          "uses_today": 28,
-          "accounts_week": 28,
-          "uses_week": 30
+          "name": "MashupSpecies",
+          "url": "https://hachyderm.io/tags/mashupspecies",
+          "accounts_today": 5,
+          "uses_today": 12,
+          "accounts_week": 79,
+          "uses_week": 292
         },
         {
           "rank": 9,
-          "name": "kohaku",
-          "url": "https://hachyderm.io/tags/kohaku",
-          "accounts_today": 23,
-          "uses_today": 136,
-          "accounts_week": 23,
-          "uses_week": 136
+          "name": "fursuitfriday",
+          "url": "https://hachyderm.io/tags/fursuitfriday",
+          "accounts_today": 17,
+          "uses_today": 17,
+          "accounts_week": 25,
+          "uses_week": 37
         },
         {
           "rank": 10,
-          "name": "nye",
-          "url": "https://hachyderm.io/tags/nye",
-          "accounts_today": 91,
-          "uses_today": 114,
-          "accounts_week": 116,
-          "uses_week": 139
+          "name": "footpathfriday",
+          "url": "https://hachyderm.io/tags/footpathfriday",
+          "accounts_today": 12,
+          "uses_today": 12,
+          "accounts_week": 16,
+          "uses_week": 16
         },
         {
           "rank": 11,
-          "name": "doorsday",
-          "url": "https://hachyderm.io/tags/doorsday",
-          "accounts_today": 28,
-          "uses_today": 28,
-          "accounts_week": 31,
-          "uses_week": 31
+          "name": "newyear",
+          "url": "https://hachyderm.io/tags/newyear",
+          "accounts_today": 220,
+          "uses_today": 307,
+          "accounts_week": 612,
+          "uses_week": 842
         },
         {
           "rank": 12,
-          "name": "thelast",
-          "url": "https://hachyderm.io/tags/thelast",
-          "accounts_today": 22,
-          "uses_today": 24,
-          "accounts_week": 22,
-          "uses_week": 24
+          "name": "publicdomainday",
+          "url": "https://hachyderm.io/tags/publicdomainday",
+          "accounts_today": 16,
+          "uses_today": 34,
+          "accounts_week": 27,
+          "uses_week": 45
         },
         {
           "rank": 13,
-          "name": "silvester",
-          "url": "https://hachyderm.io/tags/silvester",
-          "accounts_today": 192,
-          "uses_today": 297,
-          "accounts_week": 350,
-          "uses_week": 498
+          "name": "monoculos",
+          "url": "https://hachyderm.io/tags/monoculos",
+          "accounts_today": 12,
+          "uses_today": 43,
+          "accounts_week": 13,
+          "uses_week": 44
         },
         {
           "rank": 14,
-          "name": "musiquinta",
-          "url": "https://hachyderm.io/tags/musiquinta",
-          "accounts_today": 19,
-          "uses_today": 30,
-          "accounts_week": 24,
-          "uses_week": 35
+          "name": "newyearsday",
+          "url": "https://hachyderm.io/tags/newyearsday",
+          "accounts_today": 28,
+          "uses_today": 35,
+          "accounts_week": 37,
+          "uses_week": 47
         },
         {
           "rank": 15,
-          "name": "newyear2027",
-          "url": "https://hachyderm.io/tags/newyear2027",
-          "accounts_today": 44,
-          "uses_today": 50,
-          "accounts_week": 64,
-          "uses_week": 75
+          "name": "NewYearsEve",
+          "url": "https://hachyderm.io/tags/NewYearsEve",
+          "accounts_today": 63,
+          "uses_today": 103,
+          "accounts_week": 296,
+          "uses_week": 476
         },
         {
           "rank": 16,
-          "name": "nye2027",
-          "url": "https://hachyderm.io/tags/nye2027",
-          "accounts_today": 16,
-          "uses_today": 18,
-          "accounts_week": 18,
-          "uses_week": 20
+          "name": "alternatefridaymusic",
+          "url": "https://hachyderm.io/tags/alternatefridaymusic",
+          "accounts_today": 10,
+          "uses_today": 13,
+          "accounts_week": 12,
+          "uses_week": 15
         },
         {
           "rank": 17,
-          "name": "fireworks",
-          "url": "https://hachyderm.io/tags/fireworks",
-          "accounts_today": 34,
-          "uses_today": 39,
-          "accounts_week": 48,
-          "uses_week": 55
+          "name": "vendredilecture",
+          "url": "https://hachyderm.io/tags/vendredilecture",
+          "accounts_today": 22,
+          "uses_today": 25,
+          "accounts_week": 42,
+          "uses_week": 58
         },
         {
           "rank": 18,
-          "name": "totp",
-          "url": "https://hachyderm.io/tags/totp",
-          "accounts_today": 22,
-          "uses_today": 74,
-          "accounts_week": 38,
-          "uses_week": 176
+          "name": "uksnow",
+          "url": "https://hachyderm.io/tags/uksnow",
+          "accounts_today": 10,
+          "uses_today": 11,
+          "accounts_week": 10,
+          "uses_week": 11
         },
         {
           "rank": 19,
-          "name": "felizanonuevo",
-          "url": "https://hachyderm.io/tags/felizanonuevo",
-          "accounts_today": 15,
-          "uses_today": 39,
-          "accounts_week": 17,
-          "uses_week": 41
+          "name": "happynewyear2027",
+          "url": "https://hachyderm.io/tags/happynewyear2027",
+          "accounts_today": 68,
+          "uses_today": 87,
+          "accounts_week": 129,
+          "uses_week": 175
         },
         {
           "rank": 20,
-          "name": "MoviesAboutTroubleshooting",
-          "url": "https://hachyderm.io/tags/moviesabouttroubleshooting",
-          "accounts_today": 1,
-          "uses_today": 1,
-          "accounts_week": 109,
-          "uses_week": 547
+          "name": "thursdayfivelist",
+          "url": "https://hachyderm.io/tags/thursdayfivelist",
+          "accounts_today": 4,
+          "uses_today": 5,
+          "accounts_week": 33,
+          "uses_week": 40
         }
       ]
     }
